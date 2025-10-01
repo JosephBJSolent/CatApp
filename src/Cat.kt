@@ -9,8 +9,8 @@ class Cat (val name: String, var age: Int, var weight: Int) {
         return false
     }
 
-    public fun eat() : Boolean {
-        var newWeight = weight + 1
+    public fun eat(amount: Int) : Boolean {
+        var newWeight = weight + amount
         if (newWeight >= 20){
             return false
         }
