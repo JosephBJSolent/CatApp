@@ -1,11 +1,23 @@
 class Cat (val name: String, var age: Int, var weight: Int) {
 
-    fun walk() {
-        weight--
+    public fun walk(distance: Int) : Boolean
+    {
+        if(weight - distance >= 5) {
+            weight -= distance
+            return true
+        }
+        return false
     }
 
-    fun eat() {
-        weight++
+    public fun eat() : Boolean {
+        var newWeight = weight + 1
+        if (newWeight >= 20){
+            return false
+        }
+        else{
+            weight = newWeight
+            return true
+        }
     }
 
     override fun toString() : String {
